@@ -1,0 +1,1298 @@
+Model Year,Brand Name,Name,Distance Driven,Fuel Type,Price
+2017,Hyundai,Hyundai Xcent,22000.0,petrol,5.01
+2022,Renault,Renault Kiger,30000.0,petrol,6.04
+2022,Honda,Honda City,30500.0,petrol,7.52
+2021,Renault,Renault Triber,15500.0,petrol,5.87
+2018,Hyundai,Hyundai Elite i20,15000.0,petrol,6.03
+2024,Hyundai,Hyundai Verna,7500.0,petrol,14.62
+2016,Maruti,Maruti Baleno,70500.0,petrol,4.29
+2018,Hyundai,Hyundai Elite i20,48000.0,petrol,5.40
+2022,Maruti,Maruti Celerio,38000.0,cng,5.07
+2019,Volkswagen,Volkswagen Ameo,62000.0,diesel,5.17
+2023,Hyundai,Hyundai Venue,45000.0,petrol,10.16
+2018,Hyundai,Hyundai Creta,44000.0,diesel,8.30
+2022,Maruti,Maruti S-Cross,36500.0,petrol,7.97
+2018,Maruti,Maruti Baleno,46000.0,petrol,4.45
+2018,Skoda,Skoda Superb,68500.0,petrol,12.59
+2018,Honda,Honda Amaze,13000.0,petrol,5.07
+2014,Hyundai,Hyundai Grand i10,111000.0,diesel,3.32
+2017,Jaguar,Jaguar XE,66000.0,petrol,16.90
+2021,Audi,Audi A4,66500.0,petrol,24.90
+2017,Audi,Audi A6,63500.0,petrol,18
+2018,Jeep,Jeep Compass,19500.0,petrol,8.50
+2013,Audi,Audi Q5,43500.0,diesel,11.50
+2022,Volkswagen,Volkswagen Taigun,56500.0,petrol,12.62
+2022,Skoda,Skoda Slavia,42500.0,petrol,11.81
+2018,Hyundai,Hyundai Elite i20,23500.0,petrol,6.33
+2016,Honda,Honda Amaze,32000.0,petrol,4.09
+2021,Kia,Kia Seltos,62000.0,petrol,10.90
+2023,Maruti,Maruti Grand Vitara,18000.0,petrol,13.90
+2016,Hyundai,Hyundai Grand i10,68000.0,petrol,3.94
+2020,Kia,Kia Seltos,52500.0,petrol,9.91
+2022,Volkswagen,Volkswagen Vento,25500.0,petrol,8.79
+2016,Hyundai,Hyundai Creta,49500.0,petrol,6.37
+2019,Hyundai,Hyundai Elite i20,35500.0,petrol,5.18
+2013,Hyundai,Hyundai i10,116000.0,petrol,2.47
+2015,Honda,Honda City,119500.0,petrol,3.52
+2022,Hyundai,Hyundai Grand i10 Nios,21500.0,cng,5.70
+2016,Honda,Honda City,82500.0,petrol,5.62
+2020,Renault,Renault Kwid,58000.0,petrol,3.01
+2021,Jeep,Jeep Compass,67500.0,petrol,15
+2020,Volkswagen,Volkswagen Tiguan AllSpace,72000.0,petrol,19.75
+2021,Mercedes,Mercedes C-Class,45000.0,diesel,34
+2021,Jeep,Jeep Compass,66000.0,diesel,13.90
+2022,Renault,Renault Kiger,11000.0,petrol,6.91
+2019,Hyundai,Hyundai Elantra,43500.0,petrol,8.39
+2021,Kia,Kia Sonet,40500.0,petrol,9.63
+2022,Kia,Kia Sonet,23500.0,petrol,10.52
+2023,Maruti,Maruti Brezza,61500.0,petrol,10.06
+2023,Hyundai,Hyundai Alcazar,35000.0,petrol,18.22
+2022,Tata,Tata Altroz,34000.0,petrol,7.36
+2022,Maruti,Maruti XL6,31000.0,petrol,12.22
+2022,Volkswagen,Volkswagen Taigun,76500.0,petrol,11.61
+2021,Hyundai,Hyundai Aura,27000.0,petrol,5.40
+2018,Skoda,Skoda Octavia,73500.0,petrol,10.12
+2024,Hyundai,Hyundai Venue,12500.0,petrol,9.42
+2020,Kia,Kia Seltos,37000.0,petrol,10.28
+2016,Maruti,Maruti Wagon R 1.0,90000.0,petrol,3.39
+2013,Hyundai,Hyundai Verna,43000.0,petrol,3.96
+2022,Kia,Kia Seltos,35500.0,petrol,12.45
+2018,Hyundai,Hyundai Elite i20,66500.0,petrol,4.63
+2013,Maruti,Maruti Wagon R,18500.0,petrol,2.80
+2017,Mercedes,Mercedes E-Class,55000.0,diesel,29
+2019,Jeep,Jeep Compass,61000.0,diesel,10.50
+2020,Maruti,Maruti S-Presso,33500.0,petrol,3.71
+2019,Kia,Kia Seltos,34000.0,petrol,11.51
+2017,Maruti,Maruti Ciaz,89000.0,petrol,5.05
+2023,Maruti,Maruti Grand Vitara,17000.0,petrol,14.24
+2020,Hyundai,Hyundai Grand i10 Nios,24000.0,petrol,5.32
+2018,Hyundai,Hyundai Elite i20,68000.0,petrol,5.34
+2019,Hyundai,Hyundai Grand i10 Nios,53500.0,diesel,5.83
+2019,Volkswagen,Volkswagen Vento,35500.0,petrol,6.79
+2024,Renault,Renault Triber,14000.0,petrol,6.10
+2022,Volkswagen,Volkswagen Taigun,20000.0,petrol,10.12
+2023,Hyundai,Hyundai i20 N Line,7500.0,petrol,9.07
+2021,Hyundai,Hyundai Venue,87000.0,petrol,8.28
+2022,Maruti,Maruti XL6,48500.0,petrol,11.55
+2020,Hyundai,Hyundai Creta,119500.0,petrol,11.64
+2015,Hyundai,Hyundai Creta,40500.0,petrol,5.88
+2012,Volkswagen,Volkswagen Polo,101000.0,petrol,2.56
+2018,Ford,Ford EcoSport,75000.0,petrol,5.40
+2018,Hyundai,Hyundai Grand i10,16500.0,petrol,4.23
+2021,Mercedes,Mercedes C-Class,49500.0,diesel,33.50
+2021,Mercedes,Mercedes GLA,49000.0,petrol,30.90
+2020,Kia,Kia Seltos,68000.0,petrol,12.29
+2020,Maruti,Maruti Baleno,69000.0,petrol,5.50
+2017,Skoda,Skoda Octavia,31500.0,petrol,10.91
+2022,Hyundai,Hyundai Venue,15500.0,petrol,7.90
+2022,Tata,Tata Punch,19000.0,petrol,6.79
+2022,MG,MG Astor,20500.0,petrol,11.10
+2021,Skoda,Skoda Kushaq,40000.0,petrol,12.70
+2017,Skoda,Skoda Superb,53500.0,petrol,12.78
+2023,Tata,Tata Tiago,20000.0,cng,6.71
+2022,Kia,Kia Sonet,23500.0,petrol,11.36
+2021,Kia,Kia Seltos,42500.0,petrol,11
+2021,Renault,Renault Kiger,34000.0,petrol,5.90
+2019,Hyundai,Hyundai Elite i20,45500.0,petrol,5.45
+2021,Skoda,Skoda Octavia,66500.0,petrol,17.81
+2022,Tata,Tata Tiago,92000.0,cng,4.93
+2020,Kia,Kia Seltos,96500.0,petrol,11.35
+2018,Hyundai,Hyundai Elite i20,51000.0,diesel,6.19
+2017,Maruti,Maruti Ciaz,112500.0,petrol,5.14
+2021,Hyundai,Hyundai Alcazar,97000.0,petrol,12.81
+2018,BMW,BMW 3 Series,51000.0,diesel,20.50
+2017,Honda,Honda WR-V,75000.0,petrol,5.12
+2019,Honda,Honda BR-V,37500.0,petrol,8.13
+2022,Kia,Kia Sonet,17500.0,petrol,10.53
+2022,Skoda,Skoda Slavia,50000.0,petrol,12.03
+2021,Kia,Kia Seltos,12000.0,petrol,11.46
+2021,Volkswagen,Volkswagen Vento,48500.0,petrol,8.59
+2023,Skoda,Skoda Kushaq,22500.0,petrol,11.25
+2022,Kia,Kia Seltos,46000.0,petrol,14.81
+2022,Renault,Renault Kwid,8500.0,petrol,4
+2022,Renault,Renault Kiger,49500.0,petrol,6.40
+2022,Tata,Tata Tigor,42500.0,cng,6.33
+2022,Maruti,Maruti Brezza,63500.0,petrol,9.49
+2022,Kia,Kia Seltos,16500.0,petrol,11.22
+2022,Tata,Tata Nexon,47000.0,petrol,7.68
+2019,Honda,Honda City,49000.0,petrol,7.44
+2022,Maruti,Maruti S-Cross,92000.0,petrol,6.17
+2021,MG,MG Hector,106500.0,diesel,11.46
+2017,Hyundai,Hyundai Creta,64000.0,petrol,7.06
+2016,Hyundai,Hyundai Grand i10,34500.0,petrol,4.25
+2024,Hyundai,Hyundai i20 N Line,30500.0,petrol,8.72
+2023,Renault,Renault Kiger,18500.0,petrol,8.14
+2022,Hyundai,Hyundai Venue,20000.0,petrol,8.39
+2022,Tata,Tata Tigor,34500.0,cng,6.42
+2022,Mahindra,Mahindra Thar,72500.0,petrol,11.57
+2023,Skoda,Skoda Kushaq,14000.0,petrol,10.61
+2017,Maruti,Maruti Ciaz,85500.0,petrol,5.83
+2021,Nissan,Nissan Magnite,51000.0,petrol,5.31
+2022,Renault,Renault Kiger,5000.0,petrol,7.59
+2017,Hyundai,Hyundai Elite i20,63500.0,petrol,4.81
+2018,Hyundai,Hyundai Creta,56000.0,petrol,7.76
+2021,Maruti,Maruti Baleno,55000.0,petrol,6.04
+2021,Renault,Renault Kiger,42000.0,petrol,6.11
+2016,Maruti,Maruti Wagon R 1.0,18000.0,petrol,3.77
+2017,Datsun,Datsun GO,16000.0,petrol,2.68
+2017,Maruti,Maruti Celerio,55000.0,petrol,3.36
+2014,Honda,Honda Brio,43500.0,petrol,3.16
+2014,Hyundai,Hyundai Elantra,82000.0,petrol,4.54
+2021,Kia,Kia Seltos,25500.0,petrol,12.25
+2021,Tata,Tata Altroz,25500.0,petrol,6.54
+2017,Renault,Renault Kwid,29000.0,petrol,2.57
+2022,Skoda,Skoda Octavia,56000.0,petrol,22.36
+2020,Renault,Renault Triber,14500.0,petrol,5.88
+2017,Honda,Honda BR-V,87500.0,petrol,6.19
+2021,Tata,Tata Altroz,30000.0,petrol,6.17
+2021,Maruti,Maruti Ciaz,48500.0,petrol,7.97
+2021,Kia,Kia Seltos,24000.0,petrol,12.47
+2020,Kia,Kia Seltos,51500.0,petrol,12.01
+2016,Volkswagen,Volkswagen Polo,43500.0,petrol,4.08
+2020,Renault,Renault Triber,30500.0,petrol,5.34
+2022,Maruti,Maruti Celerio,21500.0,petrol,5.44
+2022,Tata,Tata Tiago,31000.0,petrol,5.34
+2018,Maruti,Maruti Wagon R 1.0,27000.0,petrol,4.18
+2018,Tata,Tata Nexon,41000.0,diesel,6.42
+2022,Volkswagen,Volkswagen Taigun,33000.0,petrol,12.74
+2019,Hyundai,Hyundai Verna,27500.0,petrol,8.15
+2020,Mahindra,Mahindra XUV 300,55500.0,diesel,7.96
+2016,Hyundai,Hyundai Elite i20,60500.0,petrol,4.07
+2021,Tata,Tata Harrier,94500.0,diesel,14.06
+2019,Maruti,Maruti Ciaz,54500.0,petrol,6.41
+2015,Honda,Honda City,57500.0,petrol,5.05
+2022,Kia,Kia Seltos,48500.0,diesel,16.32
+2021,Kia,Kia Seltos,22000.0,petrol,9.93
+2017,Honda,Honda BR-V,59500.0,petrol,7.06
+2022,Kia,Kia Seltos,39000.0,petrol,13.32
+2022,Volkswagen,Volkswagen Virtus,24500.0,petrol,12.03
+2021,Skoda,Skoda Kushaq,49000.0,petrol,11.42
+2015,Hyundai,Hyundai Xcent,53000.0,petrol,4.08
+2023,Hyundai,Hyundai i20 N Line,44500.0,petrol,9.42
+2020,Hyundai,Hyundai Santro,17000.0,petrol,4.29
+2021,Nissan,Nissan Magnite,55500.0,petrol,4.76
+2019,Honda,Honda City,25000.0,petrol,7.42
+2021,Honda,Honda Amaze,15000.0,petrol,7.26
+2020,Renault,Renault Kwid,20000.0,petrol,4.15
+2020,Hyundai,Hyundai Verna,26500.0,diesel,10.68
+2018,Maruti,Maruti Baleno,19500.0,petrol,5.52
+2020,Kia,Kia Seltos,87000.0,diesel,11.34
+2021,Volkswagen,Volkswagen Vento,101000.0,petrol,7.24
+2019,Honda,Honda Amaze,103000.0,petrol,5.54
+2022,Tata,Tata Altroz,41500.0,petrol,6.43
+2018,Honda,Honda City,106000.0,petrol,5.43
+2021,Renault,Renault Kwid,23500.0,petrol,4.13
+2022,Renault,Renault Kiger,7000.0,petrol,6.36
+2017,Honda,Honda City,47500.0,petrol,7.36
+2015,Hyundai,Hyundai Elite i20,69000.0,petrol,4.30
+2015,Maruti,Maruti Wagon R,57000.0,petrol,3.01
+2022,MG,MG Astor,38500.0,petrol,10.56
+2019,Hyundai,Hyundai Grand i10,30500.0,cng,4.96
+2022,Mahindra,Mahindra XUV 300,27000.0,petrol,8.49
+2022,Renault,Renault Triber,33500.0,petrol,5.34
+2019,Maruti,Maruti Ignis,25000.0,petrol,5.43
+2022,Renault,Renault Triber,19000.0,petrol,6.12
+2019,Honda,Honda Jazz,28000.0,petrol,6.20
+2022,MG,MG Astor,95500.0,petrol,9.26
+2018,Datsun,Datsun Redi-GO,35500.0,petrol,2.44
+2019,Hyundai,Hyundai Elite i20,90500.0,diesel,5.89
+2016,Maruti,Maruti Alto K10,24500.0,petrol,2.78
+2012,Honda,Honda City,103500.0,petrol,3.02
+2013,Volkswagen,Volkswagen Polo,60000.0,petrol,3.08
+2015,Mahindra,Mahindra XUV500,109500.0,diesel,6.74
+2015,Hyundai,Hyundai Xcent,38000.0,petrol,3.59
+2018,Maruti,Maruti Vitara Brezza,45000.0,diesel,7.57
+2016,Volkswagen,Volkswagen Vento,49500.0,petrol,5.34
+2025,Tata,Tata Altroz,4000.0,petrol,7.98
+2023,Kia,Kia Carens,34000.0,diesel,16.44
+2017,Hyundai,Hyundai Creta,72500.0,petrol,7.92
+2021,Honda,Honda City,33500.0,petrol,10.41
+2023,Tata,Tata Altroz,24500.0,petrol,7.24
+2021,Renault,Renault Kwid,13000.0,petrol,4.20
+2017,Hyundai,Hyundai Xcent,38500.0,petrol,4.28
+2023,Toyota,Toyota Urban Cruiser Hyryder,56500.0,hybrid,17.90
+2015,Hyundai,Hyundai Elite i20,35500.0,petrol,4.29
+2021,Renault,Renault Kwid,24500.0,petrol,4.13
+2017,Hyundai,Hyundai Grand i10,36500.0,petrol,4.38
+2017,Hyundai,Hyundai Elantra,47000.0,petrol,8.25
+2017,Datsun,Datsun Redi-GO,66000.0,petrol,2.15
+2014,Hyundai,Hyundai Grand i10,51000.0,petrol,3.78
+2016,Maruti,Maruti Celerio,69500.0,petrol,3.27
+2013,Honda,Honda City,122500.0,petrol,3.22
+2013,Hyundai,Hyundai i10,39500.0,petrol,2.46
+2013,Hyundai,Hyundai Grand i10,61500.0,petrol,3.30
+2016,Hyundai,Hyundai Elite i20,25500.0,petrol,4.32
+2020,Maruti,Maruti Celerio,43000.0,petrol,3.95
+2018,Hyundai,Hyundai Elite i20,29500.0,petrol,6.34
+2016,Maruti,Maruti Baleno,58000.0,petrol,3.97
+2017,Hyundai,Hyundai Grand i10,48000.0,petrol,4.24
+2022,Hyundai,Hyundai Venue,20500.0,petrol,8.13
+2022,Tata,Tata Tigor,43000.0,cng,6.12
+2018,Ford,Ford EcoSport,46000.0,petrol,5.58
+2020,Mahindra,Mahindra XUV 300,30000.0,petrol,7.63
+2018,Maruti,Maruti Alto K10,33500.0,petrol,3.18
+2015,Hyundai,Hyundai Elite i20,50000.0,petrol,4.14
+2023,Renault,Renault Triber,16500.0,petrol,7.13
+2017,Hyundai,Hyundai Grand i10,30500.0,petrol,4.33
+2015,Hyundai,Hyundai Elite i20,45000.0,petrol,4.51
+2022,Renault,Renault Kwid,16000.0,petrol,3.75
+2022,Skoda,Skoda Kushaq,46500.0,petrol,11.64
+2014,Hyundai,Hyundai Grand i10,41000.0,petrol,3.18
+2016,Toyota,Toyota Etios Liva,67000.0,petrol,3.55
+2016,Volkswagen,Volkswagen Vento,82000.0,cng,3.62
+2021,Hyundai,Hyundai Grand i10 Nios,111500.0,petrol,4.80
+2018,Maruti,Maruti Dzire,68000.0,petrol,5.55
+2022,Hyundai,Hyundai Venue,17000.0,petrol,9.12
+2018,Maruti,Maruti Ignis,63000.0,petrol,4.43
+2019,Maruti,Maruti S-Presso,8500.0,petrol,3.64
+2022,Tata,Tata Nexon,7500.0,petrol,8.23
+2020,Kia,Kia Seltos,68000.0,diesel,11.82
+2020,Maruti,Maruti Ciaz,49500.0,petrol,7.38
+2022,Renault,Renault Kiger,27500.0,petrol,7.86
+2022,Maruti,Maruti Brezza,15000.0,petrol,11.41
+2017,Hyundai,Hyundai Xcent,29000.0,petrol,4.28
+2021,Tata,Tata Tiago,36000.0,petrol,4.71
+2022,Nissan,Nissan Magnite,14000.0,petrol,5.45
+2019,Honda,Honda Amaze,31500.0,petrol,5.13
+2023,Maruti,Maruti Baleno,25500.0,petrol,8.31
+2023,Maruti,Maruti S-Presso,12500.0,cng,4.39
+2018,Datsun,Datsun Redi-GO,41500.0,petrol,2.20
+2020,Renault,Renault Kwid,19500.0,petrol,3.11
+2015,Ford,Ford EcoSport,55000.0,petrol,3.77
+2014,Hyundai,Hyundai Grand i10,92000.0,petrol,2.96
+2024,Nissan,Nissan Magnite,26000.0,petrol,5.79
+2025,Tata,Tata Curvv,10500.0,petrol,15.42
+2022,Tata,Tata Tigor,27500.0,cng,6.47
+2020,Hyundai,Hyundai Elite i20,38000.0,petrol,5.49
+2021,Mahindra,Mahindra Thar,28000.0,petrol,12.09
+2020,Tata,Tata Tiago,36000.0,petrol,4.68
+2018,Hyundai,Hyundai Creta,46500.0,petrol,8.47
+2018,Renault,Renault Kwid,58500.0,petrol,3.24
+2019,Honda,Honda City,67500.0,petrol,5.66
+2021,Hyundai,Hyundai Creta,70500.0,petrol,10.07
+2020,Maruti,Maruti Swift,11500.0,petrol,5.99
+2017,Maruti,Maruti Baleno,29500.0,petrol,4.81
+2023,Tata,Tata Punch,14500.0,petrol,6.35
+2015,Honda,Honda City,48500.0,petrol,4.40
+2022,Renault,Renault Triber,36000.0,petrol,4.96
+2021,Maruti,Maruti Ciaz,70500.0,petrol,7.41
+2013,Honda,Honda City,64500.0,petrol,3.24
+2016,Hyundai,Hyundai Xcent,39500.0,petrol,3.55
+2012,Maruti,Maruti Swift Dzire,46000.0,petrol,3.12
+2018,Mahindra,Mahindra KUV100 NXT,33500.0,petrol,3.29
+2012,Honda,Honda Brio,35500.0,petrol,2.08
+2023,Honda,Honda Amaze,16000.0,petrol,7.57
+2021,Honda,Honda WR-V,52500.0,petrol,6.70
+2015,Maruti,Maruti Celerio,35500.0,petrol,3.40
+2020,Hyundai,Hyundai Elite i20,54500.0,petrol,5.34
+2019,Hyundai,Hyundai Elite i20,26500.0,petrol,5.20
+2023,Tata,Tata Punch,9500.0,petrol,7.42
+2023,Skoda,Skoda Kushaq,29500.0,petrol,8.45
+2019,Maruti,Maruti S-Cross,53000.0,diesel,7.18
+2021,Maruti,Maruti New Ertiga,39500.0,petrol,8.62
+2022,Tata,Tata Altroz,20000.0,petrol,5.71
+2018,Maruti,Maruti Ciaz,24500.0,petrol,7.45
+2022,Mahindra,Mahindra XUV 300,38500.0,petrol,7.68
+2024,Tata,Tata Tiago,2000.0,petrol,5.66
+2020,Maruti,Maruti Alto 800,24500.0,petrol,3.28
+2020,Kia,Kia Seltos,39000.0,petrol,11.74
+2011,Maruti,Maruti Wagon R,53500.0,petrol,2.07
+2016,Maruti,Maruti Baleno,72000.0,petrol,4.05
+2014,Hyundai,Hyundai Grand i10,50500.0,petrol,3.48
+2020,Hyundai,Hyundai Grand i10 Nios,70500.0,petrol,4.60
+2016,Skoda,Skoda Rapid,67000.0,petrol,4.51
+2021,Tata,Tata Harrier,53000.0,diesel,15.39
+2022,Nissan,Nissan Magnite,29000.0,petrol,5.70
+2023,Maruti,Maruti Brezza,28500.0,petrol,9.34
+2021,Maruti,Maruti S-Presso,23000.0,cng,3.73
+2024,Skoda,Skoda Kushaq,12500.0,petrol,11.97
+2018,Maruti,Maruti Swift,52000.0,petrol,4.20
+2022,Kia,Kia Carens,20500.0,petrol,12.06
+2016,Maruti,Maruti Baleno,82500.0,petrol,3.83
+2022,Maruti,Maruti Ertiga,14500.0,petrol,11.05
+2018,Hyundai,Hyundai Grand i10,12000.0,petrol,4.39
+2022,MG,MG Astor,35500.0,petrol,10.36
+2014,Maruti,Maruti Swift,25000.0,petrol,3.27
+2021,Kia,Kia Sonet,32000.0,petrol,9.66
+2022,Hyundai,Hyundai Venue,11500.0,petrol,9.18
+2021,Tata,Tata Nexon,13000.0,diesel,9.24
+2019,Toyota,Toyota Glanza,98500.0,petrol,5.46
+2017,Renault,Renault Kwid,80000.0,petrol,2.32
+2021,Maruti,Maruti Ignis,120500.0,petrol,5.17
+2013,Hyundai,Hyundai Grand i10,63000.0,petrol,2.77
+2014,Ford,Ford Figo,31500.0,petrol,2.18
+2020,Maruti,Maruti S-Presso,13500.0,petrol,3.32
+2020,Tata,Tata Tiago,33500.0,petrol,4.62
+2023,Hyundai,Hyundai Grand i10 Nios,27500.0,petrol,5.79
+2019,Hyundai,Hyundai Elite i20,32000.0,petrol,6.10
+2019,Mahindra,Mahindra XUV500,60500.0,diesel,11.45
+2020,Kia,Kia Seltos,79000.0,diesel,11.15
+2016,Maruti,Maruti Ertiga,61500.0,petrol,6.45
+2015,Maruti,Maruti Ciaz,80500.0,petrol,4.38
+2022,Honda,Honda Amaze,35500.0,petrol,7.49
+2019,Ford,Ford EcoSport,72000.0,petrol,6.39
+2022,Tata,Tata Tiago,8500.0,petrol,5.54
+2022,Tata,Tata Punch,34500.0,petrol,6.57
+2019,Kia,Kia Seltos,44000.0,petrol,11.55
+2021,Renault,Renault Kiger,29000.0,petrol,5.05
+2014,Maruti,Maruti Swift,71000.0,petrol,3.18
+2015,Hyundai,Hyundai Elite i20,55000.0,petrol,3.97
+2017,Renault,Renault Kwid,27500.0,petrol,2.87
+2018,Maruti,Maruti Baleno,107000.0,petrol,4.96
+2017,Hyundai,Hyundai Elite i20,60000.0,petrol,4.11
+2018,Tata,Tata Tigor,40500.0,petrol,4.33
+2018,Maruti,Maruti Baleno,57000.0,petrol,5.14
+2021,Hyundai,Hyundai Venue,24000.0,petrol,8.96
+2022,Tata,Tata Punch,31500.0,petrol,6.97
+2019,Hyundai,Hyundai Creta,57500.0,petrol,8.23
+2016,Hyundai,Hyundai Grand i10,60000.0,petrol,3.43
+2018,Maruti,Maruti Baleno,51500.0,petrol,5.47
+2021,Hyundai,Hyundai New i20,26500.0,petrol,8.08
+2020,Hyundai,Hyundai Verna,39500.0,petrol,9.66
+2016,Maruti,Maruti Baleno,28500.0,petrol,4.47
+2017,Maruti,Maruti Ignis,38000.0,petrol,4.29
+2024,Renault,Renault Kwid,15500.0,petrol,5.15
+2022,Honda,Honda City,17500.0,petrol,10.95
+2022,Tata,Tata Nexon,16000.0,diesel,10.83
+2018,Ford,Ford EcoSport,59500.0,petrol,5.14
+2023,Volkswagen,Volkswagen Virtus,15500.0,petrol,13.29
+2016,Volkswagen,Volkswagen Polo,82500.0,petrol,3.41
+2014,Hyundai,Hyundai Grand i10,70000.0,petrol,2.99
+2017,Hyundai,Hyundai Elite i20,56000.0,diesel,5.40
+2015,Hyundai,Hyundai Elite i20,110000.0,diesel,4.74
+2017,Volkswagen,Volkswagen Ameo,95000.0,diesel,4.66
+2021,Hyundai,Hyundai Aura,60000.0,petrol,5.65
+2023,Maruti,Maruti Celerio,13500.0,petrol,4.95
+2018,Maruti,Maruti Swift,60000.0,petrol,4.67
+2021,Renault,Renault Kiger,34000.0,petrol,5.59
+2015,Maruti,Maruti Ertiga,48500.0,petrol,6.58
+2022,Renault,Renault Kwid,11000.0,petrol,4.22
+2022,Maruti,Maruti S-Presso,72500.0,cng,3.96
+2020,Tata,Tata Altroz,48000.0,petrol,4.91
+2018,Maruti,Maruti Swift,43000.0,petrol,4.72
+2018,Hyundai,Hyundai Verna,42500.0,petrol,6.35
+2021,MG,MG Hector,53500.0,petrol,12.12
+2023,Maruti,Maruti Swift,34500.0,petrol,6.37
+2021,Honda,Honda Jazz,23500.0,petrol,6.95
+2021,Hyundai,Hyundai Grand i10 Nios,64000.0,cng,4.98
+2021,Renault,Renault Kwid,16500.0,petrol,3.89
+2021,Tata,Tata Nexon,30500.0,diesel,9.66
+2022,Toyota,Toyota Glanza,40000.0,petrol,5.69
+2014,Hyundai,Hyundai Xcent,71500.0,petrol,2.79
+2022,Tata,Tata Altroz,30000.0,petrol,6.77
+2021,Hyundai,Hyundai i20,98500.0,petrol,6.42
+2021,Honda,Honda Jazz,18000.0,petrol,7.86
+2020,Kia,Kia Seltos,25500.0,petrol,12.13
+2016,Hyundai,Hyundai i20 Active,69500.0,petrol,4.62
+2018,Maruti,Maruti Alto K10,49500.0,petrol,3.17
+2022,Kia,Kia Carens,27000.0,petrol,10.52
+2022,Honda,Honda City,23000.0,petrol,9.95
+2022,Hyundai,Hyundai Grand i10 Nios,46000.0,cng,5.84
+2023,Maruti,Maruti Alto K10,14500.0,petrol,4.38
+2021,Hyundai,Hyundai Creta,77000.0,petrol,12.42
+2022,Renault,Renault Kiger,20500.0,petrol,6.88
+2021,Tata,Tata Altroz,22500.0,petrol,6.13
+2015,Maruti,Maruti Celerio,63000.0,petrol,3.10
+2022,Maruti,Maruti Ciaz,58000.0,petrol,8.37
+2016,Toyota,Toyota Innova,48500.0,diesel,9.98
+2023,Tata,Tata Nexon,20500.0,petrol,8.95
+2018,Renault,Renault Kwid,45000.0,petrol,2.43
+2018,Mahindra,Mahindra TUV 300 PLUS,66500.0,diesel,7.49
+2012,Nissan,Nissan Sunny,98500.0,petrol,2.35
+2017,Hyundai,Hyundai Creta,33500.0,cng,7.22
+2021,Kia,Kia Sonet,115500.0,diesel,9.12
+2019,Maruti,Maruti Alto K10,22000.0,cng,3.74
+2021,Renault,Renault Triber,63000.0,petrol,5.35
+2021,MG,MG Hector,44000.0,petrol,12.02
+2022,Maruti,Maruti Celerio,13500.0,cng,5.19
+2017,Maruti,Maruti Baleno,55500.0,petrol,4.96
+2015,Maruti,Maruti Celerio,58500.0,petrol,3.19
+2022,Mahindra,Mahindra XUV700,30000.0,petrol,15.22
+2021,Mahindra,Mahindra Thar,10500.0,petrol,12.32
+2023,Maruti,Maruti Celerio,5500.0,petrol,6.12
+2022,Maruti,Maruti Dzire,32500.0,petrol,6.13
+2022,Tata,Tata Nexon,66000.0,diesel,9.67
+2023,Renault,Renault Kwid,13500.0,petrol,3.96
+2021,Tata,Tata Harrier,44000.0,diesel,15.20
+2019,Hyundai,Hyundai Elite i20,19000.0,petrol,5.49
+2019,Honda,Honda Civic,30500.0,diesel,16.72
+2012,Volkswagen,Volkswagen Polo,45500.0,petrol,2.91
+2016,Honda,Honda Amaze,77500.0,diesel,4.39
+2012,Honda,Honda City,53500.0,petrol,2.89
+2015,Honda,Honda Amaze,80000.0,petrol,3.86
+2019,Honda,Honda Amaze,38500.0,petrol,5.09
+2022,Kia,Kia Carens,39500.0,petrol,12.24
+2022,Toyota,Toyota Glanza,41500.0,petrol,5.52
+2022,Mahindra,Mahindra Thar,45000.0,petrol,9.67
+2019,Honda,Honda Civic,51500.0,petrol,12
+2015,Hyundai,Hyundai Grand i10,22000.0,petrol,3.48
+2018,Hyundai,Hyundai Elite i20,22500.0,petrol,5.14
+2021,Kia,Kia Sonet,57500.0,petrol,8.36
+2019,Maruti,Maruti Baleno,39500.0,cng,5.75
+2021,Tata,Tata Harrier,45000.0,diesel,15.84
+2019,Hyundai,Hyundai Grand i10,23500.0,petrol,4.42
+2018,Hyundai,Hyundai Creta,77000.0,petrol,6.99
+2022,Maruti,Maruti Celerio,25000.0,petrol,5.11
+2021,Kia,Kia Sonet,37000.0,petrol,7.89
+2017,Maruti,Maruti Swift,39000.0,petrol,3.80
+2021,Hyundai,Hyundai Venue,47500.0,petrol,7.92
+2013,Honda,Honda Brio,39500.0,petrol,2.23
+2021,Maruti,Maruti XL6,107000.0,petrol,9.37
+2022,Maruti,Maruti Swift,51500.0,cng,5.86
+2014,Honda,Honda City,101000.0,petrol,4.03
+2015,Honda,Honda City,62000.0,petrol,4.87
+2024,Maruti,Maruti Alto K10,15500.0,petrol,4.28
+2018,Maruti,Maruti Dzire,20000.0,petrol,5.09
+2015,Hyundai,Hyundai Xcent,74500.0,petrol,2.73
+2018,Nissan,Nissan Micra,34000.0,petrol,3.68
+2015,Maruti,Maruti Swift,67000.0,petrol,3.31
+2023,Skoda,Skoda Slavia,9000.0,petrol,10.77
+2021,Honda,Honda Jazz,26500.0,petrol,7.24
+2022,Hyundai,Hyundai Creta,23000.0,petrol,14.15
+2020,Kia,Kia Seltos,55000.0,diesel,10.92
+2017,Renault,Renault Kwid,66500.0,petrol,2.86
+2019,Maruti,Maruti Swift,16500.0,petrol,5.93
+2021,Tata,Tata Tiago,14000.0,petrol,5.06
+2024,Tata,Tata Tigor,13000.0,cng,7.94
+2014,Maruti,Maruti Swift Dzire,56000.0,petrol,3.77
+2022,Maruti,Maruti Ciaz,31500.0,petrol,8.71
+2021,Renault,Renault Duster,26500.0,petrol,6.72
+2018,Hyundai,Hyundai Grand i10,101500.0,petrol,3.64
+2019,Hyundai,Hyundai Verna,61500.0,petrol,6.46
+2023,Hyundai,Hyundai Creta,96000.0,diesel,15.65
+2022,Kia,Kia Carens,51500.0,diesel,13.90
+2020,Kia,Kia Sonet,52500.0,petrol,8.34
+2022,Hyundai,Hyundai Verna,56500.0,petrol,9.37
+2021,Honda,Honda City,43000.0,petrol,9.58
+2016,Honda,Honda BR-V,78000.0,petrol,6.56
+2022,Tata,Tata Tigor,17000.0,petrol,5.73
+2018,Maruti,Maruti Dzire,36500.0,petrol,4.92
+2021,Maruti,Maruti XL6,45500.0,petrol,8.63
+2016,Maruti,Maruti Ertiga,67500.0,petrol,6.14
+2019,Maruti,Maruti Ignis,34000.0,petrol,5.59
+2021,Hyundai,Hyundai Venue,38500.0,petrol,7.75
+2020,Kia,Kia Seltos,36500.0,petrol,11.49
+2019,Honda,Honda Amaze,57000.0,petrol,5.10
+2018,Maruti,Maruti Swift,55000.0,petrol,4.99
+2020,Hyundai,Hyundai Creta,33500.0,petrol,12.72
+2023,Mahindra,Mahindra Scorpio N,39000.0,diesel,22.16
+2013,Maruti,Maruti Swift Dzire,28500.0,petrol,3.31
+2015,Maruti,Maruti Wagon R,90500.0,cng,2.69
+2013,Volkswagen,Volkswagen Polo,89500.0,petrol,2.88
+2018,Datsun,Datsun Redi-GO,18000.0,petrol,2.65
+2015,Honda,Honda City,77000.0,petrol,4.54
+2019,Honda,Honda Amaze,44500.0,petrol,5.85
+2021,Maruti,Maruti S-Cross,35000.0,petrol,8.65
+2017,Maruti,Maruti Baleno,9000.0,petrol,4.52
+2020,Hyundai,Hyundai Creta,51500.0,petrol,10.98
+2022,Honda,Honda City,40500.0,petrol,10.25
+2024,Maruti,Maruti Alto K10,6000.0,petrol,4.96
+2019,Tata,Tata Nexon,43000.0,petrol,6.28
+2022,Tata,Tata Punch,29000.0,petrol,6.66
+2021,Tata,Tata Tigor,32000.0,petrol,5.28
+2022,Renault,Renault Kiger,29000.0,petrol,6.44
+2017,Hyundai,Hyundai Elite i20,25000.0,petrol,4.93
+2021,Toyota,Toyota Glanza,42500.0,petrol,6.73
+2018,Hyundai,Hyundai Verna,49500.0,petrol,6.43
+2022,Maruti,Maruti Ciaz,43000.0,petrol,8.21
+2021,Maruti,Maruti Ciaz,50000.0,petrol,7.95
+2021,Kia,Kia Sonet,31000.0,petrol,7.38
+2017,Hyundai,Hyundai Eon,37500.0,petrol,2.13
+2013,Maruti,Maruti Swift Dzire,115500.0,petrol,2.73
+2016,Maruti,Maruti Celerio,70500.0,petrol,3.11
+2018,Renault,Renault Duster,98000.0,petrol,4.94
+2022,Hyundai,Hyundai Venue,23000.0,petrol,7.55
+2025,Tata,Tata Curvv,14500.0,petrol,12.82
+2021,Tata,Tata Nexon,2500.0,petrol,8.60
+2021,Tata,Tata Tiago,12500.0,petrol,5.04
+2022,Mahindra,Mahindra XUV 300,30000.0,petrol,7.97
+2022,Mahindra,Mahindra XUV700,21500.0,diesel,18.08
+2022,Honda,Honda City,20500.0,petrol,9.96
+2022,Honda,Honda City,48000.0,petrol,9.43
+2018,Hyundai,Hyundai Creta,70500.0,petrol,7.52
+2019,Maruti,Maruti Dzire,74500.0,petrol,5.71
+2022,Tata,Tata Tiago,27500.0,petrol+cng,6.16
+2019,Maruti,Maruti Eeco,25000.0,petrol,3.97
+2022,Hyundai,Hyundai New Santro 1.1,29000.0,petrol+cng,5.08
+2020,Honda,Honda City,19500.0,petrol,8.88
+2021,Mahindra,Mahindra Scorpio,43000.0,diesel,11.19
+2022,Hyundai,Hyundai New Santro 1.1,96500.0,petrol+cng,4.53
+2022,Tata,Tata Tigor,39000.0,petrol+cng,5.67
+2018,Nissan,Nissan Terrano,78000.0,diesel,7.29
+2023,Skoda,Skoda Octavia,38500.0,petrol,19.89
+2019,Renault,Renault Triber,106500.0,petrol,4.14
+2023,Hyundai,Hyundai Venue,20500.0,petrol,8.50
+2025,Hyundai,Hyundai Exter,500.0,petrol,8.81
+2018,Maruti,Maruti Celerio,48000.0,cng,3.68
+2015,Hyundai,Hyundai Elite i20,73000.0,petrol,3.49
+2020,Skoda,Skoda Superb,62500.0,petrol,16.29
+2021,Maruti,Maruti Baleno,17000.0,petrol,6.90
+2022,Hyundai,Hyundai Venue,48000.0,petrol,7.29
+2022,Toyota,Toyota Urban Cruiser,36000.0,petrol,7.37
+2020,Honda,Honda Amaze,30000.0,petrol,6.67
+2020,Hyundai,Hyundai Elite i20,27000.0,petrol,5.21
+2021,Maruti,Maruti Wagon R,35000.0,cng,4.72
+2020,Renault,Renault Kwid,22000.0,petrol,3.64
+2022,Maruti,Maruti Baleno,41500.0,petrol,6.30
+2017,Hyundai,Hyundai Elite i20,33500.0,petrol,4.47
+2022,Maruti,Maruti S-Cross,15500.0,petrol,8.29
+2014,Maruti,Maruti Celerio,130000.0,cng,2.75
+2014,Maruti,Maruti Swift,36500.0,petrol,3.29
+2013,Honda,Honda Brio,64000.0,petrol,2.31
+2020,Kia,Kia Seltos,84500.0,diesel,11.39
+2015,BMW,BMW X3,52000.0,diesel,16.50
+2021,Hyundai,Hyundai Grand i10 Nios,61500.0,diesel,6.19
+2014,Honda,Honda Mobilio,79500.0,diesel,4.69
+2022,Hyundai,Hyundai Grand i10 Nios,40500.0,cng,6.02
+2020,Kia,Kia Seltos,38000.0,petrol,12.34
+2016,Honda,Honda City,75500.0,petrol,4.35
+2017,Maruti,Maruti Wagon R,42000.0,cng,3.69
+2020,Maruti,Maruti Ignis,23000.0,petrol,5.25
+2021,Tata,Tata Tiago,20500.0,petrol,5.47
+2014,Hyundai,Hyundai Xcent,29000.0,petrol,3.55
+2017,Hyundai,Hyundai Creta,63500.0,diesel,7.71
+2017,Hyundai,Hyundai Elite i20,36000.0,petrol,5.30
+2015,Maruti,Maruti Baleno,53500.0,petrol,4.25
+2024,Honda,Honda City,23000.0,petrol,11
+2015,Maruti,Maruti Ciaz,27000.0,petrol,4.33
+2018,Honda,Honda Jazz,29500.0,petrol,4.57
+2019,Renault,Renault Kwid,33500.0,petrol,3.20
+2014,Honda,Honda City,70000.0,petrol,4.54
+2020,Maruti,Maruti Ignis,86500.0,petrol,4.53
+2022,Tata,Tata Tiago,61000.0,petrol,4.36
+2019,Audi,Audi Q3,32500.0,petrol,19.25
+2017,Honda,Honda Jazz,46000.0,petrol,4.48
+2016,Tata,Tata Tiago,40000.0,diesel,4.20
+2021,Tata,Tata Nexon,62000.0,diesel,9.38
+2022,Mahindra,Mahindra Thar,26000.0,petrol,11.99
+2022,Mahindra,Mahindra XUV700,58000.0,diesel,13.71
+2017,Hyundai,Hyundai Creta,42500.0,petrol,7.15
+2023,Tata,Tata Punch,31000.0,petrol,6.07
+2018,Honda,Honda City,36000.0,petrol,7.15
+2023,Honda,Honda City,45000.0,petrol,10.87
+2023,Tata,Tata Punch,8500.0,cng,8.28
+2015,Hyundai,Hyundai Grand i10,7000.0,petrol,3.64
+2023,Maruti,Maruti Brezza,14000.0,petrol,9.68
+2017,Maruti,Maruti S-Cross,71500.0,diesel,6.15
+2021,Tata,Tata Safari,35500.0,diesel,15.80
+2019,Ford,Ford EcoSport,59500.0,petrol,6.13
+2017,Mahindra,Mahindra XUV500,121000.0,diesel,7.49
+2018,Honda,Honda Amaze,98000.0,diesel,5.42
+2012,Maruti,Maruti Swift,79000.0,petrol,2.91
+2016,Maruti,Maruti Baleno,58500.0,petrol,4.61
+2017,Mercedes,Mercedes E-Class,55500.0,petrol,28.50
+2016,Hyundai,Hyundai Elite i20,46000.0,petrol,4.17
+2018,Maruti,Maruti Swift,36500.0,petrol,4.81
+2021,Tata,Tata Tiago,27500.0,petrol,4.94
+2021,Maruti,Maruti Alto 800,22500.0,petrol,3.25
+2018,Toyota,Toyota Innova Crysta,67000.0,diesel,16.31
+2022,Maruti,Maruti Dzire,28000.0,petrol,6.72
+2023,Tata,Tata Nexon,22000.0,petrol,7.84
+2013,Maruti,Maruti Ertiga,123000.0,petrol,4.01
+2014,Honda,Honda City,65000.0,petrol,4.79
+2016,Tata,Tata Tiago,56000.0,petrol,3.92
+2020,Hyundai,Hyundai Grand i10 Nios,12000.0,petrol,5.91
+2018,Renault,Renault Kwid,66500.0,petrol,3
+2019,Hyundai,Hyundai Elite i20,49000.0,cng,5.50
+2021,Renault,Renault Kwid,15500.0,petrol,3.38
+2022,Renault,Renault Triber,59500.0,petrol,4.83
+2020,Hyundai,Hyundai Venue,19000.0,petrol,8.63
+2024,Renault,Renault Kwid,5000.0,petrol,5.17
+2017,Maruti,Maruti Celerio,39000.0,petrol,4.34
+2019,MG,MG Hector,23000.0,petrol,12.30
+2022,Tata,Tata Punch,37000.0,petrol,6.35
+2012,Nissan,Nissan Sunny,54000.0,petrol,2.39
+2017,Maruti,Maruti Ciaz,45000.0,petrol,6.64
+2012,Hyundai,Hyundai i10,95500.0,petrol,2.27
+2018,Hyundai,Hyundai Grand i10,31500.0,petrol,4.74
+2022,Tata,Tata Tiago,31000.0,cng,5.80
+2022,Skoda,Skoda Kushaq,33000.0,petrol,10.55
+2015,Toyota,Toyota Etios,64000.0,petrol,3.71
+2017,Tata,Tata Tiago,30000.0,petrol,4.36
+2015,Honda,Honda Jazz,84000.0,petrol,4.01
+2017,Hyundai,Hyundai Grand i10,19500.0,petrol,4.39
+2013,Maruti,Maruti Wagon R,103500.0,petrol,2.33
+2017,Renault,Renault Kwid,55000.0,petrol,3.10
+2022,Renault,Renault Kwid,18500.0,petrol,3.99
+2014,Honda,Honda Amaze,99000.0,petrol,3.01
+2021,Renault,Renault Triber,57500.0,petrol,5.54
+2016,Tata,Tata Tiago,50000.0,petrol,3.19
+2016,Renault,Renault Duster,72500.0,diesel,5.70
+2016,Hyundai,Hyundai Elite i20,79500.0,petrol,4.53
+2014,Maruti,Maruti Swift Dzire,94000.0,petrol,3.68
+2017,Tata,Tata Tiago,23000.0,petrol,3.72
+2015,Maruti,Maruti Celerio,84000.0,petrol,3.21
+2013,Hyundai,Hyundai i10,33500.0,petrol,2.57
+2015,Honda,Honda Amaze,62000.0,petrol,3.32
+2018,Hyundai,Hyundai Grand i10,20500.0,petrol,4.87
+2014,Hyundai,Hyundai Grand i10,46500.0,petrol,3.72
+2013,Maruti,Maruti Swift Dzire,86500.0,petrol,3.26
+2014,Hyundai,Hyundai Eon,52000.0,petrol,2.34
+2018,Maruti,Maruti Baleno,98000.0,petrol,4.23
+2020,Renault,Renault Kwid,22500.0,petrol,3.54
+2020,Kia,Kia Seltos,121500.0,petrol,11.49
+2015,Honda,Honda Jazz,86000.0,petrol,4.44
+2015,Hyundai,Hyundai Grand i10,77000.0,petrol,3.45
+2017,Maruti,Maruti Dzire,93000.0,petrol,4.93
+2016,Honda,Honda Jazz,55000.0,petrol,4.53
+2013,Maruti,Maruti Swift Dzire,86000.0,petrol,3.66
+2021,Honda,Honda City,40500.0,petrol,9.82
+2016,Maruti,Maruti Celerio,91000.0,petrol,3.44
+2017,Hyundai,Hyundai Grand i10,28000.0,petrol,4.21
+2018,Maruti,Maruti Ciaz,31000.0,petrol,5.54
+2019,Renault,Renault Kwid,25500.0,petrol,2.86
+2023,Renault,Renault Triber,30500.0,petrol,5.78
+2016,Honda,Honda Jazz,70000.0,petrol,4.21
+2014,Hyundai,Hyundai Grand i10,23000.0,petrol,3.91
+2021,Renault,Renault Triber,32000.0,petrol,5.37
+2022,Kia,Kia Seltos,23000.0,petrol,14.39
+2016,Hyundai,Hyundai Grand i10,40500.0,petrol,3.89
+2015,Honda,Honda City,43500.0,petrol,4.24
+2015,Maruti,Maruti Wagon R,36000.0,petrol,3.05
+2013,Maruti,Maruti Swift Dzire,67500.0,petrol,3.74
+2021,Renault,Renault Kwid,33000.0,petrol,3.73
+2015,Maruti,Maruti Wagon R,49500.0,petrol,3.13
+2016,Hyundai,Hyundai Elite i20,71000.0,petrol,4.80
+2014,Maruti,Maruti Wagon R,79000.0,petrol,2.80
+2017,Tata,Tata Zest,54000.0,petrol,3.31
+2013,Maruti,Maruti Wagon R,51500.0,petrol,2.65
+2014,Hyundai,Hyundai Grand i10,50000.0,petrol,4.07
+2019,Renault,Renault Kwid,18000.0,petrol,3.07
+2022,Tata,Tata Nexon,19000.0,petrol,8.98
+2013,Hyundai,Hyundai i10,100500.0,petrol,2.47
+2017,Renault,Renault Kwid,53500.0,petrol,2.92
+2016,Maruti,Maruti Baleno,88000.0,petrol,4.48
+2018,Hyundai,Hyundai Grand i10,38500.0,petrol,4.81
+2019,Ford,Ford EcoSport,45000.0,petrol,5.29
+2022,Renault,Renault Kiger,21000.0,petrol,5.94
+2016,Tata,Tata Zest,97500.0,petrol,3.19
+2018,Honda,Honda WR-V,99500.0,diesel,6.09
+2016,Volkswagen,Volkswagen Vento,135500.0,diesel,5.55
+2016,Hyundai,Hyundai Elite i20,68000.0,diesel,5.80
+2016,Renault,Renault Kwid,73000.0,petrol,2.22
+2016,Renault,Renault Kwid,73000.0,petrol,2.22
+2016,Hyundai,Hyundai Grand i10,74000.0,petrol,3.68
+2022,Skoda,Skoda Slavia,75000.0,petrol,9.96
+2017,Hyundai,Hyundai Grand i10,40500.0,petrol,4.46
+2017,Maruti,Maruti Wagon R 1.0,50000.0,petrol+cng,3.84
+2018,Ford,Ford EcoSport,80500.0,petrol,6.04
+2024,Hyundai,Hyundai Venue,11000.0,petrol,9.99
+2022,Toyota,Toyota Urban Cruiser,18000.0,petrol,8.24
+2021,Tata,Tata Nexon,125000.0,diesel,9.14
+2015,Maruti,Maruti Wagon R,59000.0,petrol,3.04
+2022,Renault,Renault Kwid,16500.0,petrol,4.24
+2018,Ford,Ford Freestyle,98000.0,diesel,4.92
+2015,Mahindra,Mahindra XUV500,87000.0,diesel,8.72
+2021,Renault,Renault Duster,23000.0,petrol,9.70
+2019,Tata,Tata Tiago,65500.0,petrol,4.76
+2023,Volkswagen,Volkswagen Taigun,38000.0,petrol,12.50
+2014,Hyundai,Hyundai i10,53000.0,petrol,2.43
+2011,Hyundai,Hyundai i10,98500.0,petrol,1.82
+2015,Hyundai,Hyundai Grand i10,50500.0,petrol,3.85
+2015,Maruti,Maruti Alto 800,44000.0,petrol,2.43
+2013,Maruti,Maruti Swift Dzire,62500.0,petrol,3.96
+2022,Hyundai,Hyundai Santro,46500.0,cng,5.01
+2015,Maruti,Maruti Wagon R,91000.0,cng,3.28
+2014,Hyundai,Hyundai Grand i10,85000.0,petrol,3.53
+2021,Honda,Honda City,26500.0,petrol,8.88
+2012,Maruti,Maruti Wagon R 1.0,72500.0,petrol,2.43
+2017,Maruti,Maruti Wagon R 1.0,108000.0,petrol,3.29
+2012,Maruti,Maruti Swift Dzire,92000.0,petrol,3.18
+2023,Kia,Kia Sonet,63000.0,petrol,8.72
+2018,Maruti,Maruti Celerio,38000.0,petrol,4.18
+2016,Honda,Honda Brio,61000.0,petrol,3.68
+2022,Tata,Tata Altroz,68000.0,diesel,7.52
+2022,Renault,Renault Kwid,15000.0,petrol,3.71
+2014,Hyundai,Hyundai Grand i10,58500.0,petrol,3.59
+2017,Honda,Honda Brio,66500.0,petrol,3.10
+2021,Kia,Kia Sonet,24000.0,petrol,8.12
+2017,Maruti,Maruti Celerio,25000.0,petrol,4.37
+2016,Maruti,Maruti Wagon R 1.0,55500.0,petrol,3.29
+2014,Nissan,Nissan Micra Active,36000.0,petrol,2.76
+2013,Volkswagen,Volkswagen Vento,74000.0,diesel,4.04
+2013,Maruti,Maruti Wagon R 1.0,114500.0,cng,2.67
+2018,Maruti,Maruti Baleno,72000.0,petrol,5.08
+2021,Kia,Kia Sonet,58500.0,petrol,7.64
+2015,Hyundai,Hyundai Grand i10,56000.0,petrol,3.80
+2018,Tata,Tata Nexon,60500.0,petrol,6.10
+2021,Hyundai,Hyundai Venue,123500.0,diesel,8.78
+2014,Maruti,Maruti Wagon R,72500.0,cng,3.02
+2016,Hyundai,Hyundai Grand i10,17500.0,petrol,4.13
+2022,Hyundai,Hyundai New Santro 1.1,25500.0,petrol+cng,5.26
+2019,Mahindra,Mahindra KUV100 NXT,84500.0,diesel,4.19
+2011,Honda,Honda City,93500.0,petrol,2.44
+2022,Mahindra,Mahindra Scorpio N,84500.0,petrol,14.78
+2022,Kia,Kia Sonet,18500.0,petrol,8.62
+2021,Kia,Kia Sonet,42000.0,petrol,7.98
+2023,Toyota,Toyota Urban Cruiser Hyryder,56000.0,petrol,12.58
+2018,Hyundai,Hyundai Xcent,105000.0,petrol,3.85
+2015,Maruti,Maruti Wagon R,62000.0,petrol,3.04
+2021,Renault,Renault Kwid,27000.0,petrol,3.87
+2022,Honda,Honda Amaze,108000.0,petrol,6.66
+2018,Datsun,Datsun Redi-GO,30500.0,petrol,2.59
+2023,Volkswagen,Volkswagen Virtus,31000.0,petrol,13.31
+2021,Kia,Kia Sonet,25500.0,petrol,8.15
+2022,Hyundai,Hyundai New Santro 1.1,29500.0,petrol,4.66
+2019,Hyundai,Hyundai Verna,93500.0,petrol,8.01
+2015,Toyota,Toyota Etios,58500.0,petrol,3.68
+2012,Hyundai,Hyundai Verna,109000.0,petrol,3.81
+2023,Honda,Honda City,10000.0,petrol,11.50
+2015,Tata,Tata Zest,111000.0,diesel,3.50
+2020,Kia,Kia Sonet,53500.0,petrol,9.06
+2018,Maruti,Maruti Wagon R 1.0,31500.0,petrol,4.07
+2022,Tata,Tata Nexon,19000.0,petrol,9.60
+2023,Honda,Honda Amaze,47500.0,petrol,7.40
+2016,Volkswagen,Volkswagen Ameo,119500.0,petrol,4
+2022,Kia,Kia Sonet,33500.0,petrol,8.72
+2024,Tata,Tata Nexon,14000.0,petrol,12.77
+2021,Kia,Kia Sonet,92500.0,petrol,8.62
+2016,Maruti,Maruti Wagon R 1.0,38000.0,petrol,2.95
+2022,Tata,Tata Nexon,39500.0,petrol,8.17
+2021,Tata,Tata Harrier,35000.0,diesel,14.62
+2021,Renault,Renault Duster,42000.0,petrol,8.02
+2020,Renault,Renault Duster,26000.0,petrol,7.52
+2013,Ford,Ford Figo,72500.0,petrol,2.21
+2012,Maruti,Maruti Ertiga,41000.0,petrol,5.17
+2015,Maruti,Maruti Wagon R,64500.0,cng,3.46
+2020,Kia,Kia Sonet,35500.0,petrol,7.82
+2015,Mahindra,Mahindra XUV500,128000.0,diesel,7.98
+2021,Tata,Tata Harrier,117000.0,diesel,10.95
+2023,Honda,Honda City,49500.0,hybrid,16.15
+2021,Kia,Kia Sonet,76000.0,petrol,7.42
+2015,Maruti,Maruti Swift Dzire,43000.0,petrol,4.39
+2023,Tata,Tata Altroz,68500.0,diesel,8.16
+2022,Tata,Tata Altroz,74000.0,diesel,7.09
+2016,Renault,Renault Kwid,47000.0,petrol,2.51
+2014,Maruti,Maruti Wagon R,43500.0,petrol,2.85
+2016,Hyundai,Hyundai Elite i20,14500.0,petrol,5.41
+2016,Maruti,Maruti Alto K10,45000.0,petrol,3.02
+2016,Volkswagen,Volkswagen Polo,136500.0,petrol,4.07
+2018,Ford,Ford Freestyle,41500.0,petrol,4.66
+2020,Kia,Kia Seltos,82000.0,petrol,11.22
+2018,Tata,Tata Tiago,31000.0,petrol,3.93
+2015,Honda,Honda City,39500.0,petrol,5.40
+2019,Hyundai,Hyundai Creta,81500.0,diesel,10.49
+2013,Hyundai,Hyundai i20,66000.0,petrol,3.30
+2020,Tata,Tata Nexon,24000.0,petrol,8.42
+2015,Maruti,Maruti S-Cross,97500.0,diesel,5.44
+2022,Honda,Honda Amaze,39500.0,petrol,7.13
+2015,Ford,Ford EcoSport,100000.0,diesel,4.75
+2011,Honda,Honda City,120000.0,petrol,2.88
+2016,Hyundai,Hyundai Elite i20,30000.0,petrol,4.68
+2016,Renault,Renault Kwid,33000.0,petrol,2.65
+2019,Hyundai,Hyundai Elite i20,80500.0,petrol,5.72
+2015,Maruti,Maruti Celerio,89000.0,petrol,3.34
+2013,Hyundai,Hyundai Verna,146000.0,petrol,3.53
+2018,Maruti,Maruti Baleno,63500.0,petrol,5.56
+2022,Mahindra,Mahindra XUV 300,86500.0,petrol,7.29
+2018,Tata,Tata Tiago,61000.0,petrol,4.30
+2018,Datsun,Datsun Redi-GO,27500.0,petrol,2.35
+2014,Hyundai,Hyundai Xcent,40000.0,petrol,3.57
+2021,Maruti,Maruti Vitara Brezza,60500.0,petrol,7.52
+2014,Hyundai,Hyundai Grand i10,55000.0,petrol,3.86
+2022,Maruti,Maruti Celerio,18500.0,petrol,4.77
+2017,Maruti,Maruti Dzire,83000.0,petrol,4.97
+2018,Hyundai,Hyundai Elite i20,52500.0,petrol,5.11
+2022,Tata,Tata Nexon,58500.0,petrol,7.90
+2013,Maruti,Maruti Wagon R,136000.0,petrol,2.35
+2016,Renault,Renault Kwid,35500.0,petrol,2.57
+2017,Maruti,Maruti Ciaz,47000.0,petrol,5.46
+2014,Maruti,Maruti Alto K10,59500.0,petrol,2.24
+2012,Hyundai,Hyundai i10,98000.0,petrol,2.27
+2015,Volkswagen,Volkswagen Polo,44500.0,petrol,3.67
+2019,Tata,Tata Tiago,96500.0,petrol,4.41
+2016,Maruti,Maruti Baleno,24000.0,petrol,4.85
+2017,Tata,Tata Tigor,60500.0,petrol,4.58
+2016,Maruti,Maruti Alto 800,48500.0,petrol,2.51
+2016,Renault,Renault Kwid,114500.0,petrol,2.31
+2014,Honda,Honda Brio,54500.0,petrol,2.94
+2018,Tata,Tata Tiago,38500.0,petrol,4.79
+2014,Ford,Ford EcoSport,129000.0,diesel,4.26
+2018,Maruti,Maruti Alto K10,13000.0,petrol,3.65
+2023,Kia,Kia Carens,9500.0,diesel,17.87
+2019,Tata,Tata Tiago,36500.0,petrol,5.09
+2017,Skoda,Skoda Rapid,53000.0,petrol,4.66
+2012,Maruti,Maruti Swift,79500.0,petrol,3.01
+2016,Maruti,Maruti Swift,83500.0,petrol,4.17
+2022,Mahindra,Mahindra XUV700,69000.0,petrol,15.39
+2017,Maruti,Maruti Dzire,57000.0,petrol,5.55
+2018,Maruti,Maruti Celerio,25000.0,petrol,4.71
+2020,Renault,Renault Kwid,58500.0,petrol,3.41
+2016,Honda,Honda City,75000.0,petrol,6.26
+2019,Hyundai,Hyundai Eon,40500.0,petrol,3.07
+2016,Volkswagen,Volkswagen Ameo,50500.0,petrol,4.60
+2016,Datsun,Datsun Redi-GO,57500.0,petrol,1.78
+2020,Honda,Honda Jazz,39000.0,petrol,7.41
+2021,Tata,Tata Nexon,47500.0,diesel,9.94
+2019,Mahindra,Mahindra XUV 300,84000.0,diesel,8.49
+2021,Maruti,Maruti Alto 800,79000.0,cng,3.57
+2011,Hyundai,Hyundai i10,34500.0,petrol,2.06
+2016,Hyundai,Hyundai Grand i10,59000.0,petrol,4.03
+2015,Maruti,Maruti Baleno,79500.0,petrol,4.01
+2019,Kia,Kia Seltos,67000.0,petrol,10.81
+2018,Tata,Tata Tiago,108500.0,diesel,3.91
+2018,Maruti,Maruti Ciaz,52500.0,petrol,5.94
+2023,Tata,Tata Nexon,25000.0,diesel,11.47
+2017,Mahindra,Mahindra XUV500,65500.0,diesel,7.10
+2019,Hyundai,Hyundai Grand i10,62500.0,petrol,4.68
+2016,Renault,Renault Kwid,64000.0,petrol,2.63
+2011,Hyundai,Hyundai i20,91500.0,petrol,2.75
+2016,Ford,Ford Figo,46500.0,petrol,3.64
+2019,Tata,Tata Tiago,102000.0,petrol,3.91
+2016,Volkswagen,Volkswagen Polo,88000.0,petrol,4.22
+2012,Maruti,Maruti Wagon R 1.0,79500.0,cng,2.24
+2021,Tata,Tata Nexon,21000.0,petrol,8.42
+2018,Maruti,Maruti Baleno,17500.0,petrol,6.37
+2015,Hyundai,Hyundai Elite i20,93000.0,petrol,4.72
+2018,Renault,Renault Kwid,35500.0,petrol,3.58
+2023,Honda,Honda Amaze,11000.0,petrol,8.22
+2019,Hyundai,Hyundai Elite i20,14500.0,petrol,7.05
+2022,Renault,Renault Kiger,22000.0,petrol,8.02
+2019,Renault,Renault Kwid,26500.0,petrol,3.48
+2014,Hyundai,Hyundai Xcent,68000.0,petrol,3.50
+2017,Maruti,Maruti S-Cross,109500.0,diesel,6.27
+2016,Renault,Renault Kwid,64500.0,petrol,2.68
+2020,Ford,Ford EcoSport,38500.0,petrol,7.39
+2022,Renault,Renault Kiger,36500.0,petrol,7.28
+2012,Maruti,Maruti Wagon R,74000.0,petrol,2.28
+2014,Volkswagen,Volkswagen Polo,70500.0,petrol,3.72
+2017,Ford,Ford EcoSport,52500.0,petrol,5.89
+2017,Mahindra,Mahindra TUV300,99000.0,diesel,6.84
+2015,Maruti,Maruti Alto 800,39500.0,petrol,2.46
+2022,Maruti,Maruti Ignis,31000.0,petrol,5.82
+2017,Hyundai,Hyundai Elite i20,43000.0,petrol,5.06
+2018,Honda,Honda Amaze,81000.0,petrol,5.30
+2014,Maruti,Maruti Wagon R,80500.0,petrol,2.99
+2020,Hyundai,Hyundai Venue,65000.0,petrol,7.98
+2019,Hyundai,Hyundai Xcent,66000.0,petrol,5.03
+2015,Honda,Honda Jazz,80000.0,petrol,4.47
+2014,Volkswagen,Volkswagen Vento,79000.0,petrol,3.51
+2016,Honda,Honda Brio,77500.0,petrol,2.66
+2015,Maruti,Maruti Wagon R,100500.0,petrol,2.78
+2025,Tata,Tata Altroz,4500.0,petrol,9.32
+2018,Hyundai,Hyundai Grand i10,62000.0,petrol,4.83
+2013,Maruti,Maruti Wagon R 1.0,85000.0,cng,2.81
+2022,Maruti,Maruti Grand Vitara,17000.0,petrol,11.32
+2022,Tata,Tata Nexon,52500.0,petrol,7.68
+2018,Maruti,Maruti Baleno,41000.0,petrol,4.88
+2016,Hyundai,Hyundai Elite i20,83000.0,petrol,4.92
+2018,Maruti,Maruti Baleno,81500.0,petrol,5.29
+2015,Hyundai,Hyundai Creta,105000.0,diesel,7.40
+2016,Toyota,Toyota Etios Liva,55500.0,diesel,5.89
+2021,Tata,Tata Nexon,24000.0,diesel,10.06
+2015,Maruti,Maruti Ciaz,82000.0,petrol,5.03
+2015,Volkswagen,Volkswagen Polo,94500.0,petrol,3.12
+2014,Maruti,Maruti Alto 800,40500.0,petrol,2.36
+2016,Tata,Tata Zest,74000.0,petrol,3.59
+2015,Hyundai,Hyundai i10,90000.0,petrol,3.03
+2016,Hyundai,Hyundai Eon,28000.0,petrol,2.94
+2014,Honda,Honda Brio,69500.0,petrol,2.26
+2014,Maruti,Maruti Wagon R,40000.0,petrol,3.02
+2019,Hyundai,Hyundai Grand i10,49000.0,petrol,4.95
+2017,Honda,Honda Amaze,31000.0,petrol,4.69
+2015,Maruti,Maruti Ciaz,40500.0,petrol,5.40
+2023,Honda,Honda Amaze,13500.0,petrol,8.35
+2022,Skoda,Skoda Kushaq,42000.0,petrol,14.32
+2018,Volkswagen,Volkswagen Ameo,55500.0,petrol,4.30
+2017,Renault,Renault Kwid,59500.0,petrol,2.72
+2014,Hyundai,Hyundai Grand i10,50500.0,petrol,3.62
+2019,Renault,Renault Kwid,79500.0,petrol,3.32
+2018,Maruti,Maruti Baleno,29500.0,petrol,5.07
+2020,Hyundai,Hyundai New Santro 1.1,36000.0,petrol,4.04
+2017,Maruti,Maruti Baleno,83000.0,petrol,5.06
+2018,Hyundai,Hyundai Grand i10,21500.0,petrol,4.33
+2015,Maruti,Maruti Alto K10,44000.0,petrol,2.55
+2013,Honda,Honda Amaze,88500.0,petrol,2.76
+2013,Maruti,Maruti Alto 800,81000.0,petrol,1.97
+2016,Hyundai,Hyundai Grand i10,113500.0,petrol,3.49
+2022,Kia,Kia Carens,25000.0,petrol,11.09
+2013,Hyundai,Hyundai i10,37000.0,petrol,2.84
+2016,Hyundai,Hyundai Grand i10,59500.0,petrol,3.59
+2014,Hyundai,Hyundai Verna,74500.0,petrol,3.64
+2020,Hyundai,Hyundai Creta,37500.0,diesel,12.67
+2019,Renault,Renault Kwid,42500.0,petrol,3.37
+2014,Hyundai,Hyundai Grand i10,33000.0,petrol,3.88
+2018,Tata,Tata Tiago,92500.0,petrol,3.58
+2018,Maruti,Maruti Alto K10,45000.0,petrol,3.06
+2010,Honda,Honda City,78000.0,petrol,2.54
+2021,Honda,Honda Amaze,84000.0,diesel,7.08
+2014,Maruti,Maruti Ritz,77500.0,petrol,3.02
+2021,Renault,Renault Kiger,89500.0,petrol,5.42
+2018,Tata,Tata Nexon,37500.0,petrol,7.23
+2021,Renault,Renault Kiger,44000.0,petrol,5.24
+2013,Honda,Honda Brio,37000.0,petrol,2.69
+2022,Honda,Honda WR-V,49500.0,petrol,5.56
+2012,Hyundai,Hyundai i10,63000.0,petrol,2.40
+2015,Tata,Tata Zest,123000.0,petrol,3.24
+2018,Hyundai,Hyundai Grand i10,27500.0,petrol,4.55
+2019,Honda,Honda Amaze,37000.0,petrol,5.78
+2020,Kia,Kia Seltos,107500.0,petrol,9.79
+2023,Maruti,Maruti XL6,69500.0,cng,9.68
+2018,Maruti,Maruti Ertiga,72000.0,petrol,6.65
+2020,Renault,Renault Triber,28000.0,petrol,5.04
+2020,Renault,Renault Kwid,29000.0,petrol,3.09
+2019,Renault,Renault Kwid,66500.0,petrol,3.16
+2022,Hyundai,Hyundai i20 N Line,45000.0,petrol,7.92
+2024,Toyota,Toyota Glanza,13000.0,petrol,8.52
+2024,Maruti,Maruti Brezza,11000.0,petrol,11.97
+2017,Maruti,Maruti Ciaz,66500.0,petrol,5.91
+2023,Maruti,Maruti Fronx,26000.0,petrol,8.79
+2018,Hyundai,Hyundai Grand i10,62500.0,petrol,4.24
+2016,Maruti,Maruti Baleno,58500.0,petrol,5.03
+2017,Hyundai,Hyundai Elite i20,54000.0,petrol,5.04
+2019,Hyundai,Hyundai Xcent,70500.0,petrol,5.15
+2023,Hyundai,Hyundai New i20,41000.0,cng,7.81
+2017,Renault,Renault Kwid,77000.0,petrol,2.52
+2015,Maruti,Maruti Celerio,67500.0,petrol,3.12
+2013,Toyota,Toyota Etios,109500.0,petrol,2.95
+2013,Hyundai,Hyundai i20,62000.0,petrol,3.07
+2023,Tata,Tata Altroz,25000.0,petrol,7.33
+2023,Maruti,Maruti Brezza,21500.0,petrol,10
+2023,Tata,Tata Harrier,59000.0,diesel,15.68
+2014,Maruti,Maruti Alto K10,72500.0,petrol,2.29
+2021,Kia,Kia Sonet,31500.0,petrol,8.31
+2016,Maruti,Maruti Baleno,61000.0,petrol,5.29
+2011,Maruti,Maruti Wagon R 1.0,33500.0,petrol,2.49
+2021,Honda,Honda Jazz,49500.0,petrol,7.10
+2015,Hyundai,Hyundai Grand i10,120000.0,petrol,3.69
+2014,Hyundai,Hyundai Verna,36500.0,petrol,4.25
+2018,Maruti,Maruti Alto 800,48500.0,petrol,2.76
+2022,Mahindra,Mahindra XUV700,56000.0,diesel,20.42
+2022,Tata,Tata Tiago,105000.0,cng,5.65
+2015,Honda,Honda Mobilio,57500.0,petrol,4.57
+2020,Maruti,Maruti S-Presso,28000.0,petrol,3.53
+2022,Honda,Honda Amaze,25000.0,petrol,7.25
+2021,Toyota,Toyota Urban Cruiser,64000.0,petrol,8.46
+2018,Ford,Ford Freestyle,44000.0,petrol,4.49
+2017,Honda,Honda Brio,61500.0,petrol,3.57
+2021,Honda,Honda City,59000.0,petrol,8.72
+2018,Maruti,Maruti Swift,89500.0,petrol,5.08
+2014,Hyundai,Hyundai Xcent,108000.0,petrol,3.23
+2023,Hyundai,Hyundai Verna,14500.0,petrol,13.81
+2016,Tata,Tata Zest,77500.0,petrol,3.33
+2014,Maruti,Maruti Swift Dzire,42500.0,petrol,4.33
+2019,Hyundai,Hyundai Elite i20,38500.0,petrol,5.61
+2017,Tata,Tata Tiago,44500.0,petrol,4.02
+2017,Hyundai,Hyundai Grand i10,43500.0,petrol,3.99
+2020,Maruti,Maruti XL6,52000.0,petrol,8.81
+2012,Honda,Honda City,59500.0,petrol,3.98
+2018,Hyundai,Hyundai Xcent,69000.0,petrol,4.70
+2023,Tata,Tata Punch,19000.0,petrol,6.87
+2022,Honda,Honda WR-V,103000.0,petrol,6.22
+2016,Hyundai,Hyundai Xcent,28500.0,petrol,4.18
+2022,Honda,Honda Jazz,24500.0,petrol,7.89
+2022,Tata,Tata Harrier,31500.0,diesel,17.25
+2017,Hyundai,Hyundai Elite i20,75500.0,petrol,5.39
+2014,Tata,Tata Zest,87500.0,petrol,3.20
+2014,Honda,Honda Amaze,71000.0,petrol,3.85
+2015,Maruti,Maruti Alto K10,95000.0,petrol,2.52
+2019,Hyundai,Hyundai Creta,75000.0,diesel,10.54
+2019,Renault,Renault Kwid,24000.0,petrol,3.61
+2022,Kia,Kia Sonet,21500.0,petrol,9.70
+2021,Honda,Honda WR-V,80000.0,diesel,8.50
+2021,Skoda,Skoda Superb,92500.0,petrol,23.71
+2016,Maruti,Maruti Baleno,108000.0,petrol,4.49
+2013,Maruti,Maruti Swift,98500.0,petrol,3.41
+2020,Toyota,Toyota Glanza,43500.0,petrol,6.47
+2021,Tata,Tata Nexon,31000.0,diesel,9.36
+2016,Honda,Honda Jazz,82500.0,petrol,3.77
+2017,Maruti,Maruti Alto 800,35000.0,petrol,2.80
+2016,Volkswagen,Volkswagen Vento,124500.0,diesel,6.55
+2022,Honda,Honda City,32000.0,petrol,10.62
+2015,Maruti,Maruti Alto 800,118500.0,cng,2.60
+2011,Hyundai,Hyundai i10,48500.0,petrol,2.15
+2020,Maruti,Maruti Alto 800,36000.0,petrol,3.27
+2014,Maruti,Maruti Swift Dzire,81500.0,petrol,3.82
+2013,Hyundai,Hyundai Grand i10,85500.0,petrol,2.83
+2012,Hyundai,Hyundai i10,78000.0,petrol,2.20
+2021,Renault,Renault Kiger,15000.0,petrol,5.98
+2015,Hyundai,Hyundai Grand i10,44000.0,petrol,4.22
+2018,Honda,Honda City,13000.0,petrol,7.61
+2015,Maruti,Maruti Alto 800,42000.0,petrol,2.53
+2017,Skoda,Skoda Octavia,49500.0,petrol,9.29
+2015,Hyundai,Hyundai Creta,57000.0,petrol,6
+2022,Honda,Honda City,24500.0,petrol,10.81
+2024,Kia,Kia Seltos,25000.0,petrol,17.62
+2015,Hyundai,Hyundai Grand i10,44000.0,petrol,3.80
+2019,Hyundai,Hyundai New Santro 1.1,98500.0,petrol+cng,4.17
+2022,Tata,Tata Tigor,43500.0,cng,6.41
+2017,Hyundai,Hyundai i20 Active,30000.0,petrol,5.48
+2017,Hyundai,Hyundai Grand i10,80500.0,petrol,4.08
+2011,Hyundai,Hyundai i10,60000.0,petrol,1.97
+2014,Maruti,Maruti Swift Dzire,87000.0,petrol,3.76
+2020,Hyundai,Hyundai Elite i20,107500.0,petrol,5.21
+2012,Maruti,Maruti Swift,70000.0,petrol,3.50
+2016,Hyundai,Hyundai Grand i10,27500.0,petrol,4.25
+2015,Honda,Honda Jazz,62000.0,petrol,4.22
+2016,Maruti,Maruti Wagon R,56000.0,petrol,3.21
+2013,Hyundai,Hyundai i20,92000.0,petrol,2.57
+2023,Skoda,Skoda Kushaq,22500.0,petrol,11.26
+2021,Honda,Honda City,96500.0,petrol,8.41
+2021,Mahindra,Mahindra Thar,36000.0,petrol,12.05
+2011,Maruti,Maruti Swift Dzire,59000.0,petrol,2.57
+2017,Ford,Ford EcoSport,66500.0,diesel,5.64
+2022,Tata,Tata Altroz,33000.0,petrol,7.09
+2014,Chevrolet,Chevrolet Beat,32500.0,petrol,2.32
+2014,Maruti,Maruti Wagon R,106500.0,petrol,2.52
+2021,Volkswagen,Volkswagen Vento,71000.0,petrol,6.99
+2017,Tata,Tata Tiago,60000.0,petrol,3.93
+2016,Honda,Honda Amaze,66500.0,petrol,3.93
+2016,Renault,Renault Kwid,31000.0,petrol,2.80
+2023,Maruti,Maruti Alto K10,21000.0,cng,4.79
+2023,Maruti,Maruti Ignis,18500.0,petrol,5.91
+2022,Maruti,Maruti Grand Vitara,70500.0,hybrid,14.46
+2023,Tata,Tata Tiago,19500.0,cng,6.65
+2022,Tata,Tata Tigor,43500.0,petrol+cng,6.41
+2018,Hyundai,Hyundai Eon,28000.0,petrol,3.32
+2023,Hyundai,Hyundai Creta,30500.0,petrol,13.26
+2017,Honda,Honda Jazz,62500.0,petrol,4.08
+2015,Hyundai,Hyundai Elite i20,103000.0,petrol,4.40
+2019,Hyundai,Hyundai Santro,97000.0,cng,4.12
+2023,Tata,Tata Altroz,3000.0,petrol,8.28
+2015,Maruti,Maruti Ciaz,87500.0,petrol,4.98
+2024,Tata,Tata Punch,9000.0,cng,8.49
+2014,Hyundai,Hyundai Xcent,54500.0,petrol,4.31
+2022,Hyundai,Hyundai Grand i10 Nios,12000.0,petrol,6.19
+2017,Hyundai,Hyundai Grand i10,33500.0,petrol,3.94
+2017,Hyundai,Hyundai Creta,61000.0,diesel,9.32
+2023,Mahindra,Mahindra Scorpio N,28500.0,diesel,20.19
+2016,Honda,Honda City,42000.0,petrol,5.02
+2015,Hyundai,Hyundai Elite i20,74000.0,diesel,4.52
+2015,Maruti,Maruti Alto 800,42500.0,petrol,2.45
+2022,Hyundai,Hyundai Grand i10 Nios,34500.0,cng,6.87
+2016,Tata,Tata Tiago,53500.0,cng,4.02
+2021,Ford,Ford EcoSport,32000.0,petrol,8.88
+2017,Maruti,Maruti Celerio,80000.0,petrol,3.80
+2022,Hyundai,Hyundai Santro,61000.0,cng,5.19
+2015,Mahindra,Mahindra XUV500,99000.0,diesel,7.15
+2023,Maruti,Maruti Brezza,25500.0,petrol,10.62
+2023,Renault,Renault Kiger,23500.0,petrol,8.47
+2022,Hyundai,Hyundai Venue,36500.0,petrol,9.04
+2014,Renault,Renault Duster,79000.0,diesel,4.37
+2018,Maruti,Maruti Ignis,35000.0,petrol,4.52
+2017,Mahindra,Mahindra XUV500,89500.0,diesel,9.25
+2015,Honda,Honda Jazz,116500.0,petrol,3.93
+2022,Kia,Kia Sonet,77500.0,petrol,9.73
+2015,Skoda,Skoda Rapid,119000.0,diesel,4.37
+2023,Maruti,Maruti Baleno,22500.0,petrol,8.32
+2021,Tata,Tata Nexon,50500.0,petrol,8.81
+2014,Honda,Honda Amaze,64000.0,petrol,3.10
+2020,Hyundai,Hyundai Creta,52500.0,diesel,12.03
+2018,Tata,Tata Tiago,74500.0,petrol,3.79
+2013,Maruti,Maruti Ritz,104000.0,petrol,2.64
+2018,Tata,Tata Nexon,120500.0,petrol,6.08
+2017,Maruti,Maruti Celerio,47500.0,petrol,4.02
+2019,Tata,Tata Tiago,80000.0,petrol,4.01
+2015,Hyundai,Hyundai Eon,74500.0,petrol,2.60
+2018,Maruti,Maruti Baleno,49500.0,petrol,5.96
+2022,Honda,Honda City,103500.0,petrol,8.21
+2018,Maruti,Maruti Alto K10,17500.0,petrol,3.29
+2019,Tata,Tata Tigor,37000.0,petrol,5.35
+2018,Hyundai,Hyundai Santro,52000.0,petrol,3.71
+2021,Hyundai,Hyundai Grand i10 Nios,48000.0,cng,5.75
+2014,Hyundai,Hyundai Xcent,28000.0,petrol,3.99
+2021,Renault,Renault Kiger,18500.0,petrol,5.97
+2017,Volkswagen,Volkswagen Polo,106500.0,petrol,4.69
+2011,Hyundai,Hyundai i10,64000.0,petrol,2.23
+2011,Maruti,Maruti Wagon R 1.0,56500.0,petrol,1.94
+2019,Datsun,Datsun GO,110000.0,petrol,2.52
+2016,Volkswagen,Volkswagen Vento,103000.0,petrol,4.73
+2016,Maruti,Maruti Celerio,52500.0,petrol,3.52
+2022,Nissan,Nissan Magnite,33500.0,petrol,7.16
+2022,Maruti,Maruti Celerio,7000.0,petrol,5.18
+2014,Honda,Honda City,61500.0,petrol,5.61
+2016,Hyundai,Hyundai Grand i10,25500.0,petrol,3.97
+2014,Maruti,Maruti Ertiga,63000.0,petrol,5.19
+2013,Hyundai,Hyundai i10,64500.0,petrol,2.60
+2022,Tata,Tata Harrier,47000.0,diesel,16.42
+2016,Volkswagen,Volkswagen Ameo,131000.0,diesel,5.14
+2019,Ford,Ford Figo,122000.0,diesel,4.68
+2021,Renault,Renault Kwid,7000.0,petrol,3.81
+2022,Maruti,Maruti Dzire,107500.0,cng,6.45
+2016,Renault,Renault Kwid,47000.0,petrol,2.51
+2018,Tata,Tata Tiago,91000.0,petrol,3.98
+2022,Skoda,Skoda Kushaq,42000.0,petrol,12.42
+2022,Honda,Honda WR-V,109500.0,petrol,6.15
+2016,Hyundai,Hyundai Eon,41500.0,petrol,3.04
+2015,Maruti,Maruti Alto 800,58500.0,petrol,2.48
+2019,Tata,Tata Tiago,93000.0,petrol,3.17
+2021,Mahindra,Mahindra Thar,11500.0,petrol,11.32
+2014,Hyundai,Hyundai Eon,26500.0,petrol,2.24
+2016,Renault,Renault Kwid,7000.0,petrol,3.32
+2022,Renault,Renault Triber,32500.0,petrol,5.45
+2014,Maruti,Maruti Wagon R,60500.0,petrol,3.02
+2019,Hyundai,Hyundai Grand i10,36000.0,petrol,4.20
+2022,Toyota,Toyota Urban Cruiser Hyryder,66000.0,hybrid,16.29
+2021,Maruti,Maruti Alto 800,19000.0,petrol,3.60
+2012,Maruti,Maruti Ertiga,76000.0,petrol,4.97
+2024,Hyundai,Hyundai Venue,10000.0,petrol,8.89
+2017,Renault,Renault Kwid,41000.0,petrol,2.98
+2023,Kia,Kia Seltos,20500.0,petrol,17.53
+2022,Tata,Tata Punch,27500.0,petrol,6.76
+2014,Honda,Honda Amaze,37000.0,petrol,3.91
+2015,Tata,Tata Zest,43500.0,petrol,3.85
+2021,Renault,Renault Duster,84500.0,petrol,7.59
+2012,Maruti,Maruti Swift,106500.0,petrol,3.25
+2022,Honda,Honda Amaze,27000.0,petrol,6.49
+2016,Maruti,Maruti Ciaz,59500.0,petrol,5.09
+2013,Maruti,Maruti Swift,106000.0,petrol,2.98
+2023,Hyundai,Hyundai Venue,19500.0,petrol,9.32
+2016,Maruti,Maruti Swift Dzire,60000.0,petrol,4.36
+2022,Skoda,Skoda Slavia,17000.0,petrol,13.04
+2023,Volkswagen,Volkswagen Virtus,8500.0,petrol,13.10
+2020,Hyundai,Hyundai Aura,59000.0,petrol,5.50
+2022,Hyundai,Hyundai Venue,16500.0,petrol,9.02
+2019,Honda,Honda WR-V,65500.0,diesel,7.40
+2019,Hyundai,Hyundai Grand i10,60500.0,petrol,4.58
+2023,Tata,Tata Tigor,29500.0,petrol,5.12
+2023,Tata,Tata Nexon,10000.0,petrol,7.57
+2023,Tata,Tata Tigor,40000.0,petrol+cng,6.82
+2023,Maruti,Maruti Dzire,12000.0,petrol,8.03
+2023,Honda,Honda City,39500.0,petrol,12.90
+2021,Maruti,Maruti S-Presso,41500.0,petrol,3.95
+2023,Mahindra,Mahindra Thar,24000.0,petrol,12.48
+2020,Maruti,Maruti Alto 800,14000.0,petrol,3.32
+2023,MG,MG Hector Plus,69000.0,diesel,18.12
+2021,Hyundai,Hyundai Venue,45500.0,petrol,8.46
+2020,Kia,Kia Seltos,22000.0,petrol,11.03
+2023,Hyundai,Hyundai Grand i10 Nios,36500.0,cng,6.45
+2017,Tata,Tata Hexa,33500.0,diesel,10.92
+2019,Kia,Kia Seltos,52000.0,petrol,10.33
+2022,Hyundai,Hyundai Grand i10 Nios,48500.0,cng,5.92
+2023,Maruti,Maruti Dzire,29500.0,petrol,7.22
+2016,Hyundai,Hyundai Grand i10,77000.0,petrol,3.94
+2018,Maruti,Maruti Alto 800,33500.0,petrol,3.01
+2015,Nissan,Nissan Micra,50500.0,petrol,2.76
+2012,Maruti,Maruti Wagon R,70500.0,petrol,2.47
+2022,Tata,Tata Harrier,48500.0,diesel,16.42
+2021,Kia,Kia Sonet,41500.0,diesel,10.98
+2015,Maruti,Maruti Alto K10,62000.0,petrol,2.73
+2023,Tata,Tata Nexon,23000.0,petrol,9.92
+2024,Maruti,Maruti Celerio,19500.0,petrol,6.42
+2015,Maruti,Maruti Celerio,73500.0,petrol,3.42
+2023,Tata,Tata Nexon,18000.0,petrol,9.54
+2022,Kia,Kia Seltos,31500.0,petrol,13.04
+2016,Hyundai,Hyundai Eon,32000.0,petrol,2.50
+2015,Honda,Honda City,44000.0,petrol,5.16
+2022,Kia,Kia Sonet,4500.0,petrol,9.49
+2021,Kia,Kia Sonet,28000.0,petrol,8.70
+2022,Skoda,Skoda Slavia,44000.0,petrol,13.93
+2021,Renault,Renault Triber,66000.0,petrol,5.02
+2019,Hyundai,Hyundai Grand i10,31000.0,petrol,4.09
+2021,Hyundai,Hyundai Grand i10 Nios,71500.0,cng,5.66
+2020,Kia,Kia Sonet,56500.0,petrol,8.30
+2021,Maruti,Maruti Celerio,105000.0,cng,4.54
+2023,Renault,Renault Kiger,31500.0,petrol,7.98
+2023,Renault,Renault Kiger,30000.0,petrol,8.03
+2021,Hyundai,Hyundai Santro,75000.0,petrol,4.21
+2015,Maruti,Maruti Swift,35000.0,petrol,4.35
+2015,Hyundai,Hyundai Xcent,53000.0,petrol,4.04
+2016,Tata,Tata Zest,52500.0,petrol,3.12
+2022,Maruti,Maruti Celerio,24500.0,cng,5.34
+2021,Honda,Honda Jazz,39500.0,petrol,7.81
+2015,Maruti,Maruti Wagon R 1.0,71000.0,cng,3.15
+2017,Hyundai,Hyundai Creta,58500.0,petrol,8.05
+2022,Maruti,Maruti Swift,18500.0,petrol,6.02
+2025,Tata,Tata Nexon,15000.0,petrol,11.38
+2015,Honda,Honda City,113500.0,petrol,5.26
+2017,Maruti,Maruti Alto 800,40500.0,petrol,2.56
+2012,Maruti,Maruti Alto K10,53000.0,petrol,2.02
+2018,Hyundai,Hyundai Verna,102000.0,petrol,7.36
+2024,Hyundai,Hyundai Exter,6500.0,cng,8
+2019,Maruti,Maruti Swift,39500.0,petrol,5.71
+2019,Ford,Ford Freestyle,34000.0,petrol,4.74
+2017,Maruti,Maruti Vitara Brezza,78000.0,diesel,5.78
+2019,Hyundai,Hyundai New Santro 1.1,42000.0,petrol+cng,4.76
+2015,Nissan,Nissan Micra Active,87500.0,petrol,2.83
+2018,Maruti,Maruti Dzire,46000.0,petrol,5.17
+2014,Hyundai,Hyundai i10,115500.0,petrol,2.56
+2018,Hyundai,Hyundai Grand i10,104000.0,petrol,4.07
+2013,Hyundai,Hyundai i10,96000.0,petrol,2.42
+2018,Tata,Tata Tiago,81500.0,petrol,4.15
+2023,Tata,Tata Altroz,19500.0,petrol,7.42
+2022,Tata,Tata Tigor,39000.0,cng,6.09
+2020,Ford,Ford EcoSport,60000.0,petrol,7.22
+2018,Ford,Ford EcoSport,47500.0,diesel,7.67
+2016,Toyota,Toyota Innova Crysta,69500.0,diesel,15.83
+2023,Tata,Tata Nexon,28500.0,petrol,8.99
+2013,Maruti,Maruti Ertiga,49000.0,petrol,5.38
+2018,Maruti,Maruti Baleno,46000.0,petrol,4.90
+2015,Hyundai,Hyundai Xcent,76000.0,petrol,4.03
+2016,Volkswagen,Volkswagen Ameo,55000.0,diesel,5.38
+2017,Renault,Renault Kwid,39500.0,petrol,2.96
+2019,Kia,Kia Seltos,41500.0,petrol,11.83
+2018,Ford,Ford EcoSport,30500.0,petrol,7.48
+2014,Hyundai,Hyundai Xcent,33500.0,petrol,4.57
+2023,Tata,Tata Altroz,25500.0,petrol,7.58
+2017,Maruti,Maruti Celerio,31500.0,petrol,4.27
+2022,Tata,Tata Nexon,28000.0,petrol,9.23
+2023,Renault,Renault Kwid,37000.0,petrol,3.76
+2022,Renault,Renault Kiger,34000.0,petrol,6.43
+2018,Maruti,Maruti Dzire,62500.0,petrol,4.83
+2018,Hyundai,Hyundai Elite i20,73000.0,petrol,5.22
+2022,Hyundai,Hyundai Venue,20000.0,petrol,8.93
+2016,Volkswagen,Volkswagen Ameo,117500.0,diesel,4.63
+2022,Tata,Tata Nexon,79500.0,diesel,8.47
+2016,Hyundai,Hyundai Elite i20,124500.0,petrol,4.16
+2016,Honda,Honda Brio,77500.0,petrol,3.52
+2022,Skoda,Skoda Kushaq,107500.0,petrol,13.92
+2014,Maruti,Maruti Alto K10,36000.0,petrol,2.27
+2015,Hyundai,Hyundai Xcent,94000.0,petrol,4
+2015,Maruti,Maruti Swift Dzire,65000.0,petrol,4.67
+2023,Maruti,Maruti Brezza,7500.0,petrol,10.39
+2024,Skoda,Skoda Kushaq,11500.0,petrol,14.21
+2022,Kia,Kia Sonet,29500.0,petrol,10.35
+2023,Kia,Kia Sonet,25000.0,petrol,9.73
+2017,Maruti,Maruti Ciaz,119500.0,petrol,5.41
+2015,Honda,Honda City,132500.0,petrol,4.87
+2018,Maruti,Maruti Dzire,60000.0,petrol,5.55
+2015,Hyundai,Hyundai Eon,31000.0,petrol,2.73
+2012,Hyundai,Hyundai i10,69000.0,petrol,2.61
+2016,Hyundai,Hyundai Creta,58000.0,petrol,7.11
+2022,Tata,Tata Altroz,25000.0,petrol,7.29
+2022,Tata,Tata Tigor,43000.0,cng,6.53
+2022,Hyundai,Hyundai New Santro 1.1,53500.0,petrol+cng,4.98
+2022,Honda,Honda City,24500.0,petrol,8.95
+2016,Mahindra,Mahindra XUV500,84000.0,diesel,9.53
+2014,Volkswagen,Volkswagen Polo,149000.0,petrol,3.15
+2018,Ford,Ford EcoSport,67500.0,diesel,7.04
+2021,Mahindra,Mahindra Thar,49500.0,petrol,9.99
+2012,Maruti,Maruti Wagon R 1.0,132500.0,petrol,2.36
+2015,Toyota,Toyota Etios Liva,64500.0,diesel,4.59
+2023,Honda,Honda Amaze,9500.0,petrol,8.42
+2022,Skoda,Skoda Kushaq,28000.0,petrol,12.22
+2013,Maruti,Maruti Ertiga,111000.0,petrol,5.12
+2014,Maruti,Maruti Swift Dzire,89500.0,petrol,3.57
+2016,Maruti,Maruti Wagon R 1.0,57000.0,petrol,3.54
+2015,Volkswagen,Volkswagen Polo,57500.0,petrol,3.55
+2016,Maruti,Maruti Ciaz,65000.0,petrol,5.46
+2018,Ford,Ford EcoSport,79000.0,petrol,5.61
+2015,Hyundai,Hyundai Grand i10,106000.0,petrol,3.62
+2015,Hyundai,Hyundai Elite i20,38000.0,petrol,4.81
+2016,Maruti,Maruti Swift,38500.0,petrol,4.48
+2018,Maruti,Maruti Dzire,37000.0,petrol,5.27
+2023,Skoda,Skoda Kushaq,18000.0,petrol,12.89
+2023,Maruti,Maruti Grand Vitara,25000.0,petrol,11.95
+2017,Maruti,Maruti Celerio,60000.0,petrol,4.19
+2019,Tata,Tata Nexon,38500.0,petrol,6.40
+2015,Hyundai,Hyundai Grand i10,57000.0,petrol,3.77
+2019,Ford,Ford EcoSport,40500.0,petrol,7.75
+2021,Hyundai,Hyundai Venue,47000.0,petrol,9.33
+2013,Maruti,Maruti Swift Dzire,67500.0,petrol,3.91
+2016,Hyundai,Hyundai Elite i20,131000.0,petrol,4.44
+2014,Hyundai,Hyundai Eon,56000.0,petrol,2.30
+2015,Maruti,Maruti S-Cross,97000.0,diesel,5.84
+2017,Hyundai,Hyundai Grand i10,119000.0,petrol,3.92
+2013,Maruti,Maruti Ritz,46500.0,petrol,2.29
+2021,Hyundai,Hyundai Venue,46500.0,petrol,9.28
+2016,Maruti,Maruti Ciaz,90000.0,petrol,5.60
+2022,Tata,Tata Nexon,29000.0,petrol,8.85
+2015,Maruti,Maruti Swift,59500.0,petrol,4.05
+2022,Hyundai,Hyundai New Santro 1.1,7500.0,petrol+cng,5.78
+2022,Mahindra,Mahindra Thar,58000.0,diesel,13.49
+2024,Toyota,Toyota Urban Cruiser Hyryder,22000.0,hybrid,19.25
+2019,Hyundai,Hyundai Grand i10,54500.0,cng,4.81
+2014,Maruti,Maruti Swift Dzire,21000.0,petrol,4.09
+2014,Maruti,Maruti Swift Dzire,56000.0,petrol,3.54
+2023,Toyota,Toyota Urban Cruiser Hyryder,24500.0,petrol,12.56
+2019,Maruti,Maruti Dzire,31500.0,petrol,6.31
